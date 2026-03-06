@@ -1,0 +1,16 @@
+/home/cat/mod_stealer26_cnn/model_stealer.py:672: SyntaxWarning: invalid escape sequence '\e'
+  axs[i].set_xlabel('$\epsilon$')
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1772716271.564188    7840 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1772716271.569060    7840 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1772716274.202904    7840 gpu_device.cc:2344] Cannot dlopen some GPU libraries. Please make sure the missing libraries mentioned above are installed properly if you would like to use GPU. Follow the guide at https://www.tensorflow.org/install/gpu for how to download and setup the required libraries for your platform.
+Skipping registering GPU devices...
+WARNING:absl:Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+Traceback (most recent call last):
+  File "/home/cat/mod_stealer26_cnn/model_stealer.py", line 859, in <module>
+    dnn_obj.load_cnn_full_from_path(args.cnn_model_full)
+  File "/home/cat/mod_stealer26_cnn/mstealer/libDNNLp.py", line 213, in load_cnn_full_from_path
+    tmp_model.layers[-1].set_weights([W_conv, b_conv])
+  File "/home/cat/miniforge3/lib/python3.12/site-packages/keras/src/layers/layer.py", line 706, in set_weights
+    raise ValueError(
+ValueError: Layer fc_from_conv1 weight shape (3072, 32768) is not compatible with provided weight shape (32768, 3072).

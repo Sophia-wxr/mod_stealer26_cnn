@@ -1,0 +1,21 @@
+/home/cat/mod_stealer26_cnn/model_stealer.py:672: SyntaxWarning: invalid escape sequence '\e'
+  axs[i].set_xlabel('$\epsilon$')
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1772716253.277445    7452 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1772716253.281602    7452 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1772716255.913143    7452 gpu_device.cc:2344] Cannot dlopen some GPU libraries. Please make sure the missing libraries mentioned above are installed properly if you would like to use GPU. Follow the guide at https://www.tensorflow.org/install/gpu for how to download and setup the required libraries for your platform.
+Skipping registering GPU devices...
+WARNING:absl:Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+Traceback (most recent call last):
+  File "/home/cat/mod_stealer26_cnn/model_stealer.py", line 898, in <module>
+    display_DNN(dnn_obj, with_coefs=False)
+  File "/home/cat/mod_stealer26_cnn/model_stealer.py", line 710, in display_DNN
+    input_dim = dnn_obj.get_input_dimension()
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/cat/mod_stealer26_cnn/mstealer/libDNNLp.py", line 1407, in get_input_dimension
+    last = self.get_layer(0)
+           ^^^^^^^^^^^^^^^^^
+  File "/home/cat/mod_stealer26_cnn/mstealer/libDNNLp.py", line 1338, in get_layer
+    return self.model.get_layer(index=idx)
+           ^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'get_layer'
